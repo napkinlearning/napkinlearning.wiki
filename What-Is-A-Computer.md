@@ -1,4 +1,5 @@
 
+* [Transistor](https://en.wikipedia.org/wiki/Bipolar_junction_transistor)
 * [Transistor-Transistor Logic](https://en.wikipedia.org/wiki/Transistor%E2%80%93transistor_logic)
 * Logic Gates
   * [AND](https://en.wikipedia.org/wiki/AND_gate)
