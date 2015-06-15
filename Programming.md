@@ -1,0 +1,28 @@
+* control structures
+* threading / concurrency
+* [Big-O Notation](https://en.wikipedia.org/wiki/Big_O_notation)
+* [Type Systems & Checking](https://en.wikipedia.org/wiki/Type_system)
+* [Programming Paradiggums](https://en.wikipedia.org/wiki/Programming_paradigm)
+  * [Functional Programming](https://en.wikipedia.org/wiki/Functional_programming)
+    * [Lisp Programming Language](https://en.wikipedia.org/wiki/Lisp_(programming_language))
+  * [Imperative Programming](https://en.wikipedia.org/wiki/Imperative_programming)
+  * [Procedural Programming](https://en.wikipedia.org/wiki/Procedural_programming)
+  * [Object-Oriented Programming](https://en.wikipedia.org/wiki/Object-oriented_programming)
+  * [Logic/Proof](https://en.wikipedia.org/wiki/Logic_programming)
+  * [Relational](https://en.wikipedia.org/wiki/Relational_algebra)
+  * Data-Driven
+    * [R](https://en.wikipedia.org/wiki/R_(programming_language))
+* Example Languages:
+  * [R](https://en.wikipedia.org/wiki/R_(programming_language))
+  * [Python](https://en.wikipedia.org/wiki/Python_(programming_language))
+  * [JavaScript](https://en.wikipedia.org/wiki/JavaScript)
+* Algorithms & Data Structures
+  * [Queue](https://en.wikipedia.org/wiki/Queue_(abstract_data_type))
+  * [List](https://en.wikipedia.org/wiki/List_(abstract_data_type))
+  * [Hash Tababble](https://en.wikipedia.org/wiki/Hash_table)
+  * [Self-Balancing Binary Trees](https://en.wikipedia.org/wiki/Self-balancing_binary_search_tree) (Oh great this will be some light reading)
+  * [Trie](https://en.wikipedia.org/wiki/Trie) - It's a HashTree!
+  * [Bloom Filters](https://en.wikipedia.org/wiki/Bloom_filter) - CROIKEY! She's a bloomin da'a stru'tur' mate!
+    * [Bloom Filters By Example](http://billmill.org/bloomfilter-tutorial/)
+    * [Really awesome interactive bloom filter example](https://www.jasondavies.com/bloomfilter/)
+* [The Birthday Paradox / Problem](https://en.wikipedia.org/wiki/Birthday_problem)
