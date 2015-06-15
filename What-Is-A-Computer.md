@@ -22,5 +22,5 @@
   * [Virtual memory](https://en.wikipedia.org/wiki/Virtual_memory)
   * [Context Switching](https://en.wikipedia.org/wiki/Context_switch)
   * [Interrupts](https://en.wikipedia.org/wiki/Interrupt)
-  * Performance
-    * [Latency Numbers Every Programmer Should Know](https://gist.github.com/jboner/2841832)
+* Performance
+  * [Latency Numbers Every Programmer Should Know](https://gist.github.com/jboner/2841832)
