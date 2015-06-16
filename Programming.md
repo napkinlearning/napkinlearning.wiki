@@ -26,3 +26,5 @@
     * [Bloom Filters By Example](http://billmill.org/bloomfilter-tutorial/)
     * [Really awesome interactive bloom filter example](https://www.jasondavies.com/bloomfilter/)
 * [The Birthday Paradox / Problem](https://en.wikipedia.org/wiki/Birthday_problem)
+* [Why I Hate Frameworks](http://discuss.joelonsoftware.com/?joel.3.219431.12)
+  * _So this week, we're introducing a general-purpose tool-building factory factory factory ..._
