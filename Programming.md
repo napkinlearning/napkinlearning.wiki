@@ -13,6 +13,9 @@
   * Data-Driven
     * [R](https://en.wikipedia.org/wiki/R_(programming_language))
 * Example Languages:
+  * [Java](https://en.wikipedia.org/wiki/Java)
+  * [PHP](https://en.wikipedia.org/wiki/PHP)
+  * [C](https://en.wikipedia.org/wiki/C_(programming_language))
   * [R](https://en.wikipedia.org/wiki/R_(programming_language))
   * [Python](https://en.wikipedia.org/wiki/Python_(programming_language))
   * [JavaScript](https://en.wikipedia.org/wiki/JavaScript)
