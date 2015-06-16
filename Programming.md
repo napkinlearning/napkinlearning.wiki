@@ -11,6 +11,7 @@
   * [Logic/Proof](https://en.wikipedia.org/wiki/Logic_programming)
   * [Relational](https://en.wikipedia.org/wiki/Relational_algebra)
   * Data-Driven
+    * [Spreadsheets](https://en.wikipedia.org/wiki/Spreadsheet)
     * [R](https://en.wikipedia.org/wiki/R_(programming_language))
 * Example Languages:
   * [Java](https://en.wikipedia.org/wiki/Java)
