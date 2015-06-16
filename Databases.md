@@ -8,3 +8,4 @@
   * [Isolation](https://en.wikipedia.org/wiki/Isolation_(database_systems))
   * [Durability](https://en.wikipedia.org/wiki/Durability_(database_systems))
 * [Architecture of a Database System](http://perspectives.mvdirona.com/content/binary/ArchitectureOfDatabaseSystem.pdf)
+* [Spreadsheets](https://en.wikipedia.org/wiki/Spreadsheet)
