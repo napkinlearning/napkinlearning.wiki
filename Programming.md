@@ -33,10 +33,13 @@
 * [Why I Hate Frameworks](http://discuss.joelonsoftware.com/?joel.3.219431.12)
   * _So this week, we're introducing a general-purpose tool-building factory factory factory ..._
 * Data
-  * Data Formats
-    * Fixed Length
+  * [Data Formats](https://en.wikipedia.org/wiki/File_format)
     * Structured Data
-  
-
-  * Binary Formats
+      * Syntax
+      * [Parsers](https://en.wikipedia.org/wiki/Parsing)
+      * [JSON](https://en.wikipedia.org/wiki/JSON)
+      * [HTML](https://en.wikipedia.org/wiki/HTML)
+    * Fixed Length
+    * Delimited
+    * Binary Formats
   
