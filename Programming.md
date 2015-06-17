@@ -43,6 +43,8 @@
     * Delimited
     * Binary Formats
 
+---
+
     ❯ php -r '$a = array("cat","dog"=>array(5,7,9),"butt"); print serialize($a)."\n";'
     a:3:{i:0;s:3:"cat";s:3:"dog";a:3:{i:0;i:5;i:1;i:7;i:2;i:9;}i:1;s:4:"butt";}
   
